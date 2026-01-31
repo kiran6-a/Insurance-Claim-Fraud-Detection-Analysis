@@ -139,10 +139,10 @@ INSURANCE_CLAIM_FRAUD_ANALYSIS/
 <h2> Dashboard Screenshots</h2>
 
 <h3> Overview Dashboard</h3>
-<img src="powerbi/01_insurance_fraud_dashboard_overview.png" width="100%">
+<img src="powerbi\01 insurance_fraud_dashboard.png" width="100%">
 
 <h3> Filtered Analysis View</h3>
-<img src="powerbi/02_insurance_fraud_dashboard_filtered_view.png" width="100%">
+<img src="powerbi\02 insurance_fraud_dashboard_filtered_view.png" width="100%">
 
 <hr>
 
